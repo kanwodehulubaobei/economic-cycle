@@ -1,0 +1,22 @@
+# 数据获取
+requests
+pandas
+numpy
+akshare  # A股数据
+
+# 周期分析
+scipy  # 用于信号处理和统计分析
+matplotlib  # 可选，用于可视化
+
+# 消息推送
+wechatpy  # 微信消息推送
+feishu-sdk  # 飞书消息推送
+
+# 定时任务
+APScheduler
+
+# 配置管理
+python-dotenv
+
+# 工具
+loguru  # 日志管理
